@@ -1,0 +1,1116 @@
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\appsettings.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.runtime.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.endpoints.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.exe
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.deps.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.runtimeconfig.json
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\GymManagement.pdb
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Azure.Core.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Azure.Identity.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Humanizer.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.ClientModel.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.CodeDom.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Memory.Data.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Text.Json.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.csproj.AssemblyReference.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfoInputs.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfo.cs
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.csproj.CoreCompileInputs.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cs
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\scopedcss\bundle\GymManagement.styles.css
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\scopedcss\projectbundle\GymManagement.bundle.scp.css
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManag.86DFA6C6.Up2Date
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.dll
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\refint\GymManagement.dll
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.pdb
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\GymManagement.genruntimeconfig.cache
+D:\IDB\mvc\GymManagement\obj\Debug\net8.0\ref\GymManagement.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Build.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Common.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\IDB\mvc\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\appsettings.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.runtime.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.endpoints.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.exe
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.deps.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.runtimeconfig.json
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\GymManagement.pdb
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Azure.Core.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Azure.Identity.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Humanizer.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Common.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.ClientModel.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.CodeDom.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\System.Text.Json.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Gym Project\git\GymManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.AssemblyReference.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfoInputs.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfo.cs
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.CoreCompileInputs.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cs
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\scopedcss\bundle\GymManagement.styles.css
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\scopedcss\projectbundle\GymManagement.bundle.scp.css
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManag.86DFA6C6.Up2Date
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.dll
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\refint\GymManagement.dll
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.pdb
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\GymManagement.genruntimeconfig.cache
+D:\Gym Project\git\GymManagement\obj\Debug\net8.0\ref\GymManagement.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\appsettings.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.endpoints.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.runtime.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.exe
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.deps.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.runtimeconfig.json
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\GymManagement.pdb
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Azure.Core.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Azure.Identity.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Humanizer.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Common.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.ClientModel.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.CodeDom.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\System.Text.Json.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.AssemblyReference.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfoInputs.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfo.cs
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.CoreCompileInputs.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cs
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\scopedcss\bundle\GymManagement.styles.css
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\scopedcss\projectbundle\GymManagement.bundle.scp.css
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManag.86DFA6C6.Up2Date
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\refint\GymManagement.dll
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.pdb
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\GymManagement.genruntimeconfig.cache
+D:\Gym Project\git\Gym_last_git\GymManagement\obj\Debug\net8.0\ref\GymManagement.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\appsettings.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.runtime.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.staticwebassets.endpoints.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.exe
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.deps.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.runtimeconfig.json
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\GymManagement.pdb
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Azure.Core.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Azure.Identity.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Humanizer.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Build.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Common.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.ClientModel.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.CodeDom.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Memory.Data.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\System.Text.Json.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\GeymPamect_Git\GymManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.AssemblyReference.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfoInputs.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.AssemblyInfo.cs
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.csproj.CoreCompileInputs.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.RazorAssemblyInfo.cs
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\scopedcss\bundle\GymManagement.styles.css
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\scopedcss\projectbundle\GymManagement.bundle.scp.css
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManag.86DFA6C6.Up2Date
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.dll
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\refint\GymManagement.dll
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.pdb
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\GymManagement.genruntimeconfig.cache
+D:\GeymPamect_Git\GymManagement\obj\Debug\net8.0\ref\GymManagement.dll

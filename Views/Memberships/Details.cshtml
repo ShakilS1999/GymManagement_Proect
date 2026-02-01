@@ -1,0 +1,27 @@
+﻿@model GymManagement.Models.Membership
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-info text-white">
+            <h4>Membership Package Details</h4>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Name)</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.Name)</dd>
+
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Fee)</dt>
+                <dd class="col-sm-8">৳@Html.DisplayFor(model => model.Fee)</dd>
+
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.DurationInMonths)</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.DurationInMonths) months</dd>
+            </dl>
+
+            <div class="mt-3">
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+                <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </div>
+    </div>
+</div>

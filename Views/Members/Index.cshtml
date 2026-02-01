@@ -1,0 +1,40 @@
+﻿@model IEnumerable<GymManagement.Models.Member>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Gym Member List</h2>
+        <a asp-action="Create" class="btn btn-primary">Add New Member</a>
+    </div>
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Photo</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Package</th>
+                <th>Trainer</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        <img src="@(string.IsNullOrEmpty(item.PhotoPath) ? "/images/no-image.png" : item.PhotoPath)"
+                             width="50" height="50" class="rounded-circle" />
+                    </td>
+                    <td>@item.Name</td>
+                    <td>@item.Email</td>
+                    <td>@item.Membership?.Name</td>
+                    <td>@item.Trainer?.TrainerName</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,22 @@
+﻿@model GymManagement.Models.Membership
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card border-danger shadow">
+                <div class="card-header bg-danger text-white">Are you sure?</div>
+                <div class="card-body text-center">
+                    <i class="bi bi-exclamation-triangle text-danger" style="font-size: 3rem;"></i>
+                    <p class="mt-3">Do you really want to delete package <strong>@Model.Name</strong>?</p>
+                    <p class="text-muted small">This action cannot be undone.</p>
+
+                    <form asp-action="Delete" class="mt-4">
+                        <input type="hidden" asp-for="Id" />
+                        <button type="submit" class="btn btn-danger px-4">Yes, Delete</button>
+                        <a asp-action="Index" class="btn btn-secondary px-4">Cancel</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

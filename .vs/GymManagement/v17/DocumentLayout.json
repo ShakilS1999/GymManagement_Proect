@@ -1,0 +1,591 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GeymPamect_Git\\GymManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\trainers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\trainers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\trainers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\trainers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\trainers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\trainers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\trainers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\trainers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\trainers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\trainers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\payments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\payments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\payments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\payments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\payments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\payments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\memberships\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\memberships\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\memberships\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\memberships\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\memberships\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\memberships\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\memberships\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\memberships\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\memberships\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\memberships\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\members\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\members\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\members\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\members\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\members\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\members\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\controllers\\membershipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:controllers\\membershipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\migrations\\20260201142542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:migrations\\20260201142542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|d:\\geympamect_git\\gymmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A86123BB-1A9E-48AD-A4B6-C65856928FFB}|GymManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 293,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Payments\\Create.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Create.cshtml",
+              "RelativeToolTip": "Views\\Payments\\Create.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:01:20.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Payments\\Details.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Details.cshtml",
+              "RelativeToolTip": "Views\\Payments\\Details.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:02:21.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Payments\\Delete.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Payments\\Delete.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:03:20.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainers\\Edit.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Trainers\\Edit.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-24T19:43:14.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainers\\Index.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Index.cshtml",
+              "RelativeToolTip": "Views\\Trainers\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-24T19:40:24.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainers\\Create.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Create.cshtml",
+              "RelativeToolTip": "Views\\Trainers\\Create.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-24T19:42:21.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainers\\Details.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Details.cshtml",
+              "RelativeToolTip": "Views\\Trainers\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswCMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-24T20:04:19.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainers\\Delete.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Trainers\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Trainers\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-24T20:06:07.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Payments\\Edit.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Payments\\Edit.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T04:29:45.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Payments\\Index.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Payments\\Index.cshtml",
+              "RelativeToolTip": "Views\\Payments\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T06:59:40.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Memberships\\Delete.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Memberships\\Delete.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:55:54.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\Edit.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Members\\Edit.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T04:09:05.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Memberships\\Details.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Details.cshtml",
+              "RelativeToolTip": "Views\\Memberships\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:46:39.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Memberships\\Edit.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Memberships\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:54:10.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Memberships\\Create.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Create.cshtml",
+              "RelativeToolTip": "Views\\Memberships\\Create.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:45:42.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Memberships\\Index.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Memberships\\Index.cshtml",
+              "RelativeToolTip": "Views\\Memberships\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:42:12.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\Delete.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Members\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T04:09:22.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\Details.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Details.cshtml",
+              "RelativeToolTip": "Views\\Members\\Details.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:28:29.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\Create.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Create.cshtml",
+              "RelativeToolTip": "Views\\Members\\Create.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T04:02:46.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\Index.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Members\\Index.cshtml",
+              "RelativeToolTip": "Views\\Members\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T05:27:55.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MembershipsController.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\MembershipsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MembershipsController.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\MembershipsController.cs",
+              "RelativeToolTip": "Controllers\\MembershipsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T05:34:40.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TrainersController.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T18:18:26.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MembersController.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "Controllers\\MembersController.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAqwL0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T03:58:34.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Models\\Payment.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Models\\Payment.cs",
+              "RelativeToolTip": "Models\\Payment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T02:41:15.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T06:24:33.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260201142542_init.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Migrations\\20260201142542_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260201142542_init.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Migrations\\20260201142542_init.cs",
+              "RelativeToolTip": "Migrations\\20260201142542_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:25:43.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T02:55:20.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:44:36.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Membership.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Models\\Membership.cs",
+              "RelativeDocumentMoniker": "Models\\Membership.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Models\\Membership.cs",
+              "RelativeToolTip": "Models\\Membership.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T02:38:41.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Models\\Member.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Models\\Member.cs",
+              "RelativeToolTip": "Models\\Member.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T02:40:01.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T03:03:36.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "Models\\Trainer.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Models\\Trainer.cs",
+              "RelativeToolTip": "Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T02:37:45.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T04:57:42.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-23T02:56:53.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\GeymPamect_Git\\GymManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\GeymPamect_Git\\GymManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:29:31.922Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 107,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
