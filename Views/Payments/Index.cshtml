@@ -1,0 +1,35 @@
+﻿@model IEnumerable<GymManagement.Models.Payment>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Payment Records</h2>
+        <a asp-action="Create" class="btn btn-primary">Add New Payment</a>
+    </div>
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Member Name</th>
+                <th>Amount Paid</th>
+                <th>Payment Method</th>
+                <th>Payment Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Member?.Name</td>
+                    <td>৳@item.AmountPaid</td>
+                    <td>@item.PaymentMethod</td>
+                    <td>@item.PaymentDate.ToString("dd MMM yyyy")</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

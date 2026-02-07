@@ -1,0 +1,53 @@
+﻿@model IEnumerable<GymManagement.Models.Member>
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-info text-white">
+            <h4>Members - Trainer: @ViewBag.TrainerName</h4>
+        </div>
+        <div class="card-body">
+            @if (Model.Any())
+            {
+                <p class="mb-3">Total Members: <strong>@Model.Count()</strong></p>
+
+                <table class="table table-bordered table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Membership</th>
+                            <th>Join Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var member in Model)
+                        {
+                            <tr>
+                                <td>@member.Name</td>
+                                <td>@member.Email</td>
+                                <td>@member.Phone</td>
+                                <td>@member.Membership?.Name</td>
+                                <td>@member.JoinDate.ToString("dd MMM yyyy")</td>
+                                <td>
+                                    <a asp-controller="Members" asp-action="Details" asp-route-id="@member.Id"
+                                       class="btn btn-sm btn-info">Details</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-info">No members assigned to this trainer.</div>
+            }
+
+            <div class="mt-3">
+                <a asp-action="Details" asp-route-id="@ViewBag.TrainerId" class="btn btn-info">Back to Trainer</a>
+                <a asp-action="Index" class="btn btn-secondary">All Trainers</a>
+            </div>
+        </div>
+    </div>
+</div>

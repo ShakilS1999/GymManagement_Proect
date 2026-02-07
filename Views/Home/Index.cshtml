@@ -1,0 +1,287 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container-fluid mt-4">
+    <h2 class="mb-4">
+        <i class="bi bi-speedometer2"></i> Gym Management Dashboard
+    </h2>
+
+    <!-- Statistics Cards -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-white bg-primary shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Total Members</h6>
+                            <h2 class="mb-0">@ViewBag.TotalMembers</h2>
+                        </div>
+                        <i class="bi bi-people-fill" style="font-size: 3rem; opacity: 0.3;"></i>
+                    </div>
+                    <a asp-controller="Members" asp-action="Index" class="btn btn-sm btn-light mt-2">View All</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Total Revenue</h6>
+                            <h2 class="mb-0">৳@ViewBag.TotalRevenue</h2>
+                        </div>
+                        <i class="bi bi-currency-dollar" style="font-size: 3rem; opacity: 0.3;"></i>
+                    </div>
+                    <a asp-controller="Payments" asp-action="PaymentSummary" class="btn btn-sm btn-light mt-2">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Due Payments</h6>
+                            <h2 class="mb-0">@ViewBag.DueCount</h2>
+                            <small>Amount: ৳@ViewBag.TotalDueAmount</small>
+                        </div>
+                        <i class="bi bi-exclamation-triangle-fill" style="font-size: 3rem; opacity: 0.3;"></i>
+                    </div>
+                    <a asp-controller="Payments" asp-action="DuePayments" class="btn btn-sm btn-light mt-2">View Dues</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-info shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Active Trainers</h6>
+                            <h2 class="mb-0">@ViewBag.TotalTrainers</h2>
+                        </div>
+                        <i class="bi bi-person-badge-fill" style="font-size: 3rem; opacity: 0.3;"></i>
+                    </div>
+                    <a asp-controller="Trainers" asp-action="Index" class="btn btn-sm btn-light mt-2">View All</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alerts Section -->
+    <div class="row mb-4">
+        <!-- Expiring Soon -->
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-warning text-dark">
+                    <h5><i class="bi bi-calendar-x"></i> Memberships Expiring Soon (Next 7 Days)</h5>
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.ExpiringSoon != null && ViewBag.ExpiringSoon.Count > 0)
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Member</th>
+                                        <th>Package</th>
+                                        <th>Expiry Date</th>
+                                        <th>Days Left</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var member in ViewBag.ExpiringSoon)
+                                    {
+                                        var daysLeft = (member.ExpiryDate - DateTime.Now).Days;
+                                        <tr>
+                                            <td>@member.Name</td>
+                                            <td>@member.Membership?.Name</td>
+                                            <td>@member.ExpiryDate.ToString("dd MMM yyyy")</td>
+                                            <td>
+                                                <span class="badge bg-warning">@daysLeft days</span>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No memberships expiring soon.</p>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Already Expired -->
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-danger text-white">
+                    <h5><i class="bi bi-x-circle"></i> Expired Memberships</h5>
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.ExpiredMembers != null && ViewBag.ExpiredMembers.Count > 0)
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Member</th>
+                                        <th>Package</th>
+                                        <th>Expired On</th>
+                                        <th>Days Ago</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var member in ViewBag.ExpiredMembers)
+                                    {
+                                        var daysAgo = (DateTime.Now - member.ExpiryDate).Days;
+                                        <tr>
+                                            <td>@member.Name</td>
+                                            <td>@member.Membership?.Name</td>
+                                            <td>@member.ExpiryDate.ToString("dd MMM yyyy")</td>
+                                            <td>
+                                                <span class="badge bg-danger">@daysAgo days ago</span>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No expired memberships.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="row mb-4">
+        <!-- Recent Members -->
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h5><i class="bi bi-person-plus"></i> Recent Members</h5>
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.RecentMembers != null && ViewBag.RecentMembers.Count > 0)
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Package</th>
+                                        <th>Joined</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var member in ViewBag.RecentMembers)
+                                    {
+                                        <tr>
+                                            <td>@member.Name</td>
+                                            <td>@member.Membership?.Name</td>
+                                            <td>@member.JoinDate.ToString("dd MMM yyyy")</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                        <a asp-controller="Members" asp-action="Index" class="btn btn-sm btn-primary">View All Members</a>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No members yet.</p>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Payments -->
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h5><i class="bi bi-cash-coin"></i> Recent Payments</h5>
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.RecentPayments != null && ViewBag.RecentPayments.Count > 0)
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Member</th>
+                                        <th>Amount</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var payment in ViewBag.RecentPayments)
+                                    {
+                                        <tr>
+                                            <td>@payment.Member?.Name</td>
+                                            <td>৳@payment.AmountPaid</td>
+                                            <td>@payment.PaymentDate.ToString("dd MMM yyyy")</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                        <a asp-controller="Payments" asp-action="Index" class="btn btn-sm btn-success">View All Payments</a>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No payments yet.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Membership Distribution Chart -->
+    <div class="row">
+        <div class="col-md-12">
+            <div class="card shadow">
+                <div class="card-header bg-dark text-white">
+                    <h5><i class="bi bi-pie-chart"></i> Membership Distribution</h5>
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.MembershipDistribution != null && ViewBag.MembershipDistribution.Count > 0)
+                    {
+                        <div class="row">
+                            @foreach (var item in ViewBag.MembershipDistribution)
+                            {
+                                var percentage = ViewBag.TotalMembers > 0 ? (item.Count * 100.0 / ViewBag.TotalMembers) : 0;
+                                <div class="col-md-3">
+                                    <div class="card text-center mb-3">
+                                        <div class="card-body">
+                                            <h6>@item.MembershipName</h6>
+                                            <h3>@item.Count</h3>
+                                            <div class="progress">
+                                                <div class="progress-bar bg-info" role="progressbar" style="width: @percentage%"
+                                                     aria-valuenow="@percentage" aria-valuemin="0" aria-valuemax="100">
+                                                    @percentage.ToString("F1")%
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No membership data available.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

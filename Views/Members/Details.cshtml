@@ -1,0 +1,102 @@
+﻿@model GymManagement.Models.Member
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-info text-white">
+            <h4>Member Details</h4>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.PhotoPath))
+                    {
+                        <img src="@Model.PhotoPath" class="img-fluid rounded shadow" alt="Member Photo" />
+                    }
+                    else
+                    {
+                        <img src="/images/no-image.png" class="img-fluid rounded shadow" alt="No Photo" />
+                    }
+                </div>
+                <div class="col-md-8">
+                    <dl class="row">
+                        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Name)</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Name)</dd>
+
+                        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Email)</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Email)</dd>
+
+                        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Phone)</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Phone)</dd>
+
+                        <dt class="col-sm-4">Membership Package</dt>
+                        <dd class="col-sm-8">@Model.Membership?.Name</dd>
+
+                        <dt class="col-sm-4">Personal Trainer</dt>
+                        <dd class="col-sm-8">@Model.Trainer?.TrainerName</dd>
+
+                        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.JoinDate)</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.JoinDate)</dd>
+
+                        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.ExpiryDate)</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.ExpiryDate)</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <!-- Payment Summary Section - NEW -->
+            <hr />
+            <h5 class="mt-4">Payment Summary</h5>
+            <div class="row mt-3">
+                <div class="col-md-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h6>Membership Fee</h6>
+                            <h5>৳@(Model.Membership?.Fee ?? 0)</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-success text-white">
+                        <div class="card-body">
+                            <h6>Total Paid</h6>
+                            <h5>৳@ViewBag.TotalPaid</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center @(ViewBag.DueAmount > 0 ? "bg-danger" : "bg-info") text-white">
+                        <div class="card-body">
+                            <h6>Due Amount</h6>
+                            <h5>৳@ViewBag.DueAmount</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h6>Payment Status</h6>
+                            <span class="badge @(ViewBag.PaymentStatus == "Fully Paid" ? "bg-success" : "bg-warning") fs-6">
+                                @ViewBag.PaymentStatus
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-3">
+                <p><strong>Total Payments:</strong> @ViewBag.PaymentCount</p>
+                @if (ViewBag.LastPaymentDate != null)
+                {
+                    <p><strong>Last Payment:</strong> @ViewBag.LastPaymentDate?.ToString("dd MMM yyyy")</p>
+                }
+            </div>
+
+            <div class="mt-3">
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+                <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+                <a asp-controller="Payments" asp-action="MemberPayments" asp-route-memberId="@Model.Id" class="btn btn-info">View Payment History</a>
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </div>
+    </div>
+</div>

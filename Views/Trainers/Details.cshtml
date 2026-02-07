@@ -1,0 +1,82 @@
+﻿@model GymManagement.Models.Trainer
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-info text-white">
+            <h4>Trainer Details</h4>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.TrainerName)</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.TrainerName)</dd>
+
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Specialty)</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.Specialty)</dd>
+
+                <dt class="col-sm-4">@Html.DisplayNameFor(model => model.IsAvailable)</dt>
+                <dd class="col-sm-8">
+                    @if (Model.IsAvailable)
+                    {
+                        <span class="badge bg-success">Available</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Not Available</span>
+                    }
+                </dd>
+
+                <dt class="col-sm-4">Total Members</dt>
+                <dd class="col-sm-8">
+                    <span class="badge bg-info fs-6">@ViewBag.MemberCount members</span>
+                </dd>
+            </dl>
+
+            <!-- Members List -->
+            @if (ViewBag.MemberCount > 0)
+            {
+                <hr />
+                <h5 class="mt-4">Assigned Members</h5>
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Member Name</th>
+                                <th>Email</th>
+                                <th>Membership</th>
+                                <th>Join Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var member in ViewBag.Members)
+                            {
+                                <tr>
+                                    <td>@member.Name</td>
+                                    <td>@member.Email</td>
+                                    <td>@member.Membership?.Name</td>
+                                    <td>@member.JoinDate.ToString("dd MMM yyyy")</td>
+                                    <td>
+                                        <a asp-controller="Members" asp-action="Details" asp-route-id="@member.Id"
+                                           class="btn btn-sm btn-info">View</a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info mt-3">
+                    No members assigned to this trainer yet.
+                </div>
+            }
+
+            <div class="mt-3">
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+                <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </div>
+    </div>
+</div>

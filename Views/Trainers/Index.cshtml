@@ -1,0 +1,98 @@
+﻿@model IEnumerable<GymManagement.Controllers.TrainerStatistics>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Trainers List</h2>
+        <a asp-action="Create" class="btn btn-primary">Add New Trainer</a>
+    </div>
+
+    <!-- Search Form -->
+    <form asp-action="Index" method="get" class="mb-3">
+        <div class="input-group">
+            <input type="text" name="searchString" class="form-control"
+                   placeholder="Search by name or specialty..."
+                   value="@ViewBag.SearchString" />
+            <button type="submit" class="btn btn-outline-secondary">
+                <i class="bi bi-search"></i> Search
+            </button>
+            @if (!string.IsNullOrEmpty(ViewBag.SearchString))
+            {
+                <a asp-action="Index" class="btn btn-outline-danger">Clear</a>
+            }
+        </div>
+    </form>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Trainer Name</th>
+                <th>Specialty</th>
+                <th>Members</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Trainer.TrainerName</td>
+                    <td>@item.Trainer.Specialty</td>
+                    <td>
+                        <span class="badge bg-info">@item.MemberCount members</span>
+                        @if (item.MemberCount > 0)
+                        {
+                            <a asp-action="TrainerMembers" asp-route-trainerId="@item.Trainer.Id"
+                               class="btn btn-sm btn-link">View</a>
+                        }
+                    </td>
+                    <td>
+                        @if (item.Trainer.IsAvailable)
+                        {
+                            <span class="badge bg-success">Available</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Not Available</span>
+                        }
+                    </td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Trainer.Id" class="btn btn-sm btn-warning">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.Trainer.Id" class="btn btn-sm btn-info">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.Trainer.Id" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            @if (!string.IsNullOrEmpty(ViewBag.SearchString))
+            {
+                <text>No trainers found matching "@ViewBag.SearchString".</text>
+            }
+            else
+            {
+                <text>No trainers available. Add your first trainer!</text>
+            }
+        </div>
+    }
+</div>

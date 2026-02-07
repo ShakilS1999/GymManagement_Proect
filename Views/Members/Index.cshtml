@@ -1,0 +1,111 @@
+﻿@model IEnumerable<GymManagement.Models.Member>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Gym Member List</h2>
+        <a asp-action="Create" class="btn btn-primary">Add New Member</a>
+    </div>
+
+    <!-- Search & Filter Form -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <form asp-action="Index" method="get">
+                <div class="row">
+                    <div class="col-md-4">
+                        <input type="text" name="searchString" class="form-control"
+                               placeholder="Search by name, email, or phone..."
+                               value="@ViewBag.SearchString" />
+                    </div>
+                    <div class="col-md-3">
+                        <select name="membershipFilter" class="form-select">
+                            <option value="">All Memberships</option>
+                            @foreach (var membership in ViewBag.Memberships)
+                            {
+                                <option value="@membership.Id" selected="@(ViewBag.MembershipFilter == membership.Id.ToString())">
+                                    @membership.Name
+                                </option>
+                            }
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <select name="trainerFilter" class="form-select">
+                            <option value="">All Trainers</option>
+                            @foreach (var trainer in ViewBag.Trainers)
+                            {
+                                <option value="@trainer.Id" selected="@(ViewBag.TrainerFilter == trainer.Id.ToString())">
+                                    @trainer.TrainerName
+                                </option>
+                            }
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-search"></i> Search
+                        </button>
+                    </div>
+                </div>
+                @if (!string.IsNullOrEmpty(ViewBag.SearchString) || !string.IsNullOrEmpty(ViewBag.MembershipFilter) || !string.IsNullOrEmpty(ViewBag.TrainerFilter))
+                {
+                    <div class="mt-2">
+                        <a asp-action="Index" class="btn btn-sm btn-outline-danger">Clear Filters</a>
+                    </div>
+                }
+            </form>
+        </div>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Photo</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Package</th>
+                <th>Trainer</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        <img src="@(string.IsNullOrEmpty(item.PhotoPath) ? "/images/no-image.png" : item.PhotoPath)"
+                             width="50" height="50" class="rounded-circle" />
+                    </td>
+                    <td>@item.Name</td>
+                    <td>@item.Email</td>
+                    <td>@item.Membership?.Name</td>
+                    <td>@item.Trainer?.TrainerName</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            @if (!string.IsNullOrEmpty(ViewBag.SearchString))
+            {
+                <text>No members found matching your search criteria.</text>
+            }
+            else
+            {
+                <text>No members available. Add your first member!</text>
+            }
+        </div>
+    }
+</div>

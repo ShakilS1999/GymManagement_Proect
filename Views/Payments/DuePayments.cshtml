@@ -1,0 +1,59 @@
+﻿@model IEnumerable<GymManagement.Controllers.MemberPaymentSummary>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Due Payments</h2>
+        <a asp-action="Index" class="btn btn-primary">All Payments</a>
+    </div>
+
+    @if (Model.Any())
+    {
+        <div class="alert alert-warning">
+            <strong>@Model.Count()</strong> members have pending payments.
+        </div>
+
+        <table class="table table-bordered table-hover shadow-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Member Name</th>
+                    <th>Membership</th>
+                    <th>Total Fee</th>
+                    <th>Paid</th>
+                    <th>Due Amount</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.MemberName</td>
+                        <td>@item.MembershipName</td>
+                        <td>৳@item.MembershipFee</td>
+                        <td class="text-success">৳@item.TotalPaid</td>
+                        <td class="text-danger"><strong>৳@item.DueAmount</strong></td>
+                        <td>
+                            <a asp-action="MemberPayments" asp-route-memberId="@item.MemberId" class="btn btn-sm btn-info">View Payments</a>
+                            <a asp-controller="Members" asp-action="Details" asp-route-id="@item.MemberId" class="btn btn-sm btn-secondary">Member Details</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr class="table-secondary">
+                    <td colspan="2"><strong>Total</strong></td>
+                    <td><strong>৳@Model.Sum(m => m.MembershipFee)</strong></td>
+                    <td class="text-success"><strong>৳@Model.Sum(m => m.TotalPaid)</strong></td>
+                    <td class="text-danger"><strong>৳@Model.Sum(m => m.DueAmount)</strong></td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+    }
+    else
+    {
+        <div class="alert alert-success">
+            <i class="bi bi-check-circle"></i> All members have cleared their dues!
+        </div>
+    }
+</div>

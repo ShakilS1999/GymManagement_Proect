@@ -1,0 +1,98 @@
+﻿@model GymManagement.Models.Payment
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+            <h4>Add New Payment</h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="Create">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="mb-3">
+                    <label asp-for="MemberId" class="form-label"></label>
+                    <select asp-for="MemberId" class="form-select" asp-items="ViewBag.MemberId" id="memberSelect">
+                        <option value="">-- Select Member --</option>
+                    </select>
+                    <span asp-validation-for="MemberId" class="text-danger"></span>
+                </div>
+
+                <!-- Payment Info Display - NEW -->
+                <div id="paymentInfo" class="alert alert-info" style="display:none;">
+                    <h6>Member Payment Information:</h6>
+                    <p><strong>Membership Fee:</strong> ৳<span id="membershipFee">0</span></p>
+                    <p><strong>Total Paid:</strong> ৳<span id="totalPaid">0</span></p>
+                    <p><strong>Due Amount:</strong> ৳<span id="dueAmount">0</span></p>
+                    <p><strong>Status:</strong> <span id="paymentStatus" class="badge"></span></p>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AmountPaid" class="form-label"></label>
+                    <input asp-for="AmountPaid" class="form-control" type="number" step="0.01" id="amountPaid" />
+                    <span asp-validation-for="AmountPaid" class="text-danger"></span>
+                    <small class="text-muted">Amount will auto-fill based on member's due amount.</small>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="PaymentMethod" class="form-label"></label>
+                    <select asp-for="PaymentMethod" class="form-select">
+                        <option value="">-- Select Payment Method --</option>
+                        <option value="Cash">Cash</option>
+                        <option value="Card">Card</option>
+                        <option value="Bkash">Bkash</option>
+                        <option value="Nagad">Nagad</option>
+                        <option value="Bank Transfer">Bank Transfer</option>
+                    </select>
+                    <span asp-validation-for="PaymentMethod" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="PaymentDate" class="form-label"></label>
+                    <input asp-for="PaymentDate" class="form-control" type="date" />
+                    <span asp-validation-for="PaymentDate" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <button type="submit" class="btn btn-success">Save Payment</button>
+                    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        // Enhanced member selection with payment info
+        document.getElementById('memberSelect').addEventListener('change', function() {
+            var memberId = this.value;
+            if (memberId) {
+                fetch('/Payments/GetMemberPaymentInfo?memberId=' + memberId)
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data) {
+                            document.getElementById('paymentInfo').style.display = 'block';
+                            document.getElementById('membershipFee').textContent = data.membershipFee;
+                            document.getElementById('totalPaid').textContent = data.totalPaid;
+                            document.getElementById('dueAmount').textContent = data.dueAmount;
+                            document.getElementById('amountPaid').value = data.dueAmount;
+
+                            var statusBadge = document.getElementById('paymentStatus');
+                            if (data.isPaid) {
+                                statusBadge.textContent = 'Fully Paid';
+                                statusBadge.className = 'badge bg-success';
+                            } else {
+                                statusBadge.textContent = 'Pending';
+                                statusBadge.className = 'badge bg-warning';
+                            }
+                        }
+                    });
+            } else {
+                document.getElementById('paymentInfo').style.display = 'none';
+            }
+        });
+    </script>
+}
